@@ -4,9 +4,9 @@ Fixes the 1-3 second freezes in **Minecraft Bedrock on Android** with **Vibrant 
 
 Minecraft keeps rebuilding the same shaders while you play, which freezes the game every 10-30 seconds. This Zygisk module saves the built shaders and reuses them, so the rebuilds take under a millisecond.
 
-[![Comparison video: without the fix (top) the game freezes, with it (bottom) it does not](media/showcase.jpg)](media/showcase.mp4)
+![Without the fix (top) the game freezes; with it (bottom) it does not](media/showcase.gif)
 
-[Watch the comparison video](media/showcase.mp4) (top: without, bottom: with).
+Top: without the fix. Bottom: with it. [Full video](media/showcase.mp4) (20 s, download).
 
 | 4 min of play, Vibrant Visuals | Without | With |
 |---|---|---|
