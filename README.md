@@ -35,6 +35,15 @@ To turn it off without uninstalling: `adb shell setprop debug.shaderstutterfix.m
 
 Needs the Android NDK (r26+) and Python. Run `.\build.ps1` on Windows, or `ANDROID_NDK_HOME=/path/to/ndk ./build.sh` on Linux/macOS.
 
+## Credits
+
+- [Gio470](https://github.com/Gio470): author and testing.
+- [Claude](https://claude.ai) by Anthropic: tracked down the cause and wrote the module with Gio470.
+- [Frida](https://frida.re): used to trace Minecraft's OpenGL calls and find the shader rebuilds.
+- [Magisk](https://github.com/topjohnwu/Magisk) by topjohnwu, for Zygisk. The API header is from [zygisk-module-sample](https://github.com/topjohnwu/zygisk-module-sample).
+- [KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next) and [YukiZygisk](https://github.com/Rouyashiki/YukiZygisk): the root and Zygisk setup it was tested on.
+- [Android NDK](https://developer.android.com/ndk) for building, [FFmpeg](https://ffmpeg.org) for the comparison video.
+
 ## License
 
 [GPL-3.0](LICENSE). `native/zygisk.hpp` is from [topjohnwu/zygisk-module-sample](https://github.com/topjohnwu/zygisk-module-sample) (ISC).
