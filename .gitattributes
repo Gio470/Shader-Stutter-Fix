@@ -3,3 +3,4 @@
 *.mp4 binary
 *.jpg binary
 *.gif binary
+*.svg text eol=lf

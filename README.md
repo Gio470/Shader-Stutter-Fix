@@ -1,3 +1,5 @@
+<p align="center"><img src="media/logo.svg" alt="Shader Stutter Fix" width="440"></p>
+
 # Shader Stutter Fix
 
 Fixes the 1-3 second freezes in **Minecraft Bedrock on Android** with **Vibrant Visuals** on.
@@ -43,7 +45,8 @@ Needs the Android NDK (r26+) and Python. Run `.\build.ps1` on Windows, or `ANDRO
 - [Magisk](https://github.com/topjohnwu/Magisk) by topjohnwu, for Zygisk. The API header is from [zygisk-module-sample](https://github.com/topjohnwu/zygisk-module-sample).
 - [KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next) and [YukiZygisk](https://github.com/Rouyashiki/YukiZygisk): the root and Zygisk setup it was tested on.
 - [Android NDK](https://developer.android.com/ndk) for building, [FFmpeg](https://ffmpeg.org) for the comparison video.
+- Logo based on the [HMA-OSS](https://github.com/frknkrc44/HMA-OSS) logo by frknkrc44, lettering in [Fredoka](https://github.com/google/fonts/tree/main/ofl/fredoka).
 
 ## License
 
-[GPL-3.0](LICENSE). `native/zygisk.hpp` is from [topjohnwu/zygisk-module-sample](https://github.com/topjohnwu/zygisk-module-sample) (ISC).
+[GPL-3.0](LICENSE). `native/zygisk.hpp` is from [topjohnwu/zygisk-module-sample](https://github.com/topjohnwu/zygisk-module-sample) (ISC). `media/logo.svg` is derived from the HMA-OSS logo and is under AGPL-3.0.
